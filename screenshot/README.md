@@ -1,18 +1,19 @@
-# Folder Screenshot Laporan Praktikum 6
+# Screenshot Laporan Praktikum 6
 
-Laporan `P6_2300016156_Yusuf_Ardabili.md` mengacu ke nama file berikut. Ambil
-screenshot dari aplikasi yang berjalan di **HP Android asli**, lalu simpan di
-folder ini dengan nama yang sama.
+Nama file di bawah sudah disesuaikan dengan urutan gambar pada
+`P6_2300016156_Yusuf_Ardabili.md`. Screenshot diambil dari aplikasi yang
+berjalan di HP Android asli.
 
-| File | Isi yang perlu diambil |
+| File | Isi |
 | --- | --- |
-| `01_menu_utama.jpeg` | Halaman menu Sistem Kasir (tombol Mesin Kasir dan Katalog). |
-| `02_katalog_qr.jpeg` | Halaman Katalog Produk dengan QR code tiap produk. |
-| `03_proses_pindai.jpeg` | Halaman pemindai saat kamera aktif dan mengarah ke QR. |
-| `04_keranjang_qty.jpeg` | Keranjang berisi produk yang sama dua kali, tampil `2x ...` dan total. |
-| `05_produk_tidak_dikenal.jpeg` | Dialog "Produk Tidak Dikenal" setelah memindai QR di luar database. |
-| `06_dialog_pembayaran.jpeg` | Dialog konfirmasi "Total belanja Rp ... Proses pembayaran?". |
-| `07_transaksi_berhasil.jpeg` | SnackBar "Transaksi Berhasil!" setelah menekan Ya. |
-| `08_hapus_item.jpeg` | Proses geser item keranjang (swipe to delete) atau SnackBar item dihapus. |
-| `09_analyze_test.png` | Terminal berisi hasil `flutter analyze` dan `flutter test`. |
-| `10_repo_github.png` | Halaman repository GitHub publik KasirKita. |
+| `01_menu_utama.jpg` | Menu utama Sistem Kasir. |
+| `02_katalog_qr.jpg` | Katalog Produk dengan QR code tiap produk. |
+| `03_keranjang_kosong.jpg` | Keranjang kosong, total Rp 0, tombol bayar nonaktif. |
+| `04_proses_pindai.jpg` | Kamera memindai QR dari layar laptop. |
+| `05_keranjang_qty.jpg` | Keranjang `2x Air Mineral 600ml`, total Rp 10.000. |
+| `06_produk_tidak_dikenal.jpg` | Dialog "Produk Tidak Dikenal" untuk kode BRG-999. |
+| `07_dialog_pembayaran.jpg` | Dialog konfirmasi pembayaran. |
+| `08_transaksi_berhasil.jpg` | SnackBar "Transaksi Berhasil!" setelah bayar. |
+| `09_hapus_item.jpg` | Geser item ke kiri (swipe to delete). |
+| `10_analyze_test.png` | Hasil `flutter analyze` dan `flutter test`. |
+| `11_repo_github.png` | Halaman repository GitHub publik. |
